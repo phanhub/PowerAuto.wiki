@@ -1,4 +1,5 @@
 * [Hackread - Latest Cybersecurity News, Press Releases & Technology Today](https://www.hackread.com/)
+* [Pen Tester] https://pentester.com/
 * [RedPacket](https://www.redpacketsecurity.com/)
 * [The Security Blog From MalwareTips](https://malwaretips.com/blogs/)
 * [Intel471](https://intel471.com/blog)
