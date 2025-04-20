@@ -1,0 +1,5 @@
+1. StartDate ge '@{formatDateTime(addDays(utcNow(),-7),'yyyy-MM-dd')}' 
+2. StartDate eq '@{formatDateTime(utcNow(),'yyyy-MM-dd')}' and EndDate ge '@{addDays(utcNow(),60,'yyyy-MM-dd')}' 
+3. CoursePeriod gt '5' 
+4. CourseType eq null or CourseFee eq null. 
+5. CourseAdmin/Title eq 'Lidia Holloway' CourseAdmin/EMail eq 'LidiaH@szg52.onmicrosoft.com' 6. startswith(Title, 'S') 7. StartDate le '@{utcNow()}' and CourseType eq 'Power Automate' and (CoursePeriod ge '6' or CourseFee le '1000')
